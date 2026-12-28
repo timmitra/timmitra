@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 
 #### Connect with Me
 
-Twitter | [LinkedIn](https://www.linkedin.com/in/itguycanada/) | [More Than Just Code (MTJC) Podcast](https://morethanjustcode.com) | [SpockCast Podcast](https://spockcast.com) | [Blog](https://www.it-guy.com/blog/) | [Mastodon](https://mastodon.social/@timmitra)
+Twitter | [LinkedIn](https://www.linkedin.com/in/itguycanada/) | [More Than Just Code (MTJC) Podcast](https://morethanjustcode.com) | [SpockCast Podcast](https://spockcast.com) | [Blog](https://www.it-guy.com/blog/) | [Mastodon](https://mastodon.social/@timmitra) | [BlueSky](https://bsky.app/profile/timmitra.bsky.social)
 
 #### Work
 
